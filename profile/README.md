@@ -16,7 +16,7 @@ It runs on your own computer and comes with 103 themes.
 
 ## Open source is coming
 
-Corretto is in active development. The code is not public yet, and the license will be announced with it. This organization is where it will appear.
+Corretto is in active development. The application code is not public yet, and the license will be announced with it. This organization is where it will appear.  The source of the website is already here: [corretto-ai/website](https://github.com/corretto-ai/website).
 
 **[corretto.ai](https://corretto.ai)** · [Italiano](https://corretto.ai/it/) · [info@corretto.ai](mailto:info@corretto.ai)
 
